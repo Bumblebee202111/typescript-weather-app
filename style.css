@@ -1,0 +1,60 @@
+/* Basic Reset and Body Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #f0f2f5;
+}
+
+/* The main card for the app */
+.weather-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 90%;
+    max-width: 380px;
+}
+
+h1 {
+    margin-bottom: 1.5rem;
+    color: #333;
+}
+
+/* Weather result styles */
+#weather-result h2 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    color: #111;
+}
+
+#weather-result #weather-description {
+    font-size: 1.1rem;
+    color: #555;
+    text-transform: capitalize;
+}
+
+#weather-result #temperature {
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: #007bff;
+    margin-top: 0.5rem;
+}
+
+.hidden {
+    display: none;
+}
+
+#error-message {
+    color: #d93025;
+    margin-top: 1rem;
+}
